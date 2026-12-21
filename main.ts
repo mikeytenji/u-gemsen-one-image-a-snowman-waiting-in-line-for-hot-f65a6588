@@ -1,12 +1,12 @@
 // One Image: A Snowman Waiting in Line for Hot Coffee
 //
-// The gag, in one glance: a tall snowman in earmuffs and a teal scarf
-// stands patiently in the middle of a coffee-shop queue, customers
-// ahead of him and behind him, while a huge curl of steam from the
-// steaming cup at the counter drifts straight into his carrot nose.
-// He is already melting -- drips fall from his chin and twig fingers
-// and a puddle spreads under his base -- yet he waits his turn for
-// the one drink that could finish him off.
+// The gag, in one glance: a round snowman in a teal scarf has waited
+// his turn in the coffee-shop queue -- three bundled-up customers
+// still line up behind him -- and has finally reached the counter,
+// where the barista slides him a huge steaming mug of hot coffee.
+// He is already melting, drips falling and a puddle spreading under
+// his base, yet his sparkling eyes and wide grin say he wants the
+// one drink that could finish him off, and he wants it now.
 //
 // This program delivers the finished artwork: it validates entry.png
 // (a real PNG, exactly 1024x1024, at most 1 MiB) and copies it
